@@ -22,3 +22,9 @@ https://69bccd48b1a410685a.gradio.live
 
 ## Project Goal
 To understand customer purchasing patterns and support customer segmentation for better business and marketing decisions.
+## Project Screenshot
+
+![Customer Segmentation](customer-segmentation-demo.png)
+
+## Live Demo
+[Try the Application](https://69bccd48b1a410685a.gradio.live)
